@@ -1,0 +1,81 @@
+body{
+color: #777;
+font-family: sans-serif;
+line-height: 26px;
+}
+
+.Container{
+  height: 400px ;
+  padding-left: 5%;
+  padding-right: 4%;
+}
+
+.half-left{
+  width: 50%;
+  float: left;
+}
+.half-right{
+
+  width: 50%;
+  float: right;
+}
+
+.purple-color{
+  color: #8845f4;
+}
+h1{
+  font-size: 40px;
+}
+.primary-btn{
+  color: white;
+  background-color: #8845f4;
+  padding: 13px 32px;
+  border-radius: 15px;
+  text-decoration: underline;
+  outline: auto;
+  border: none;
+  cursor: pointer;
+  
+}
+.primary-btn:hover{
+  background-color: white;
+  color: black;
+
+}
+.spiderimage{
+  width: 50%;
+  padding-left: 15%;
+  
+}
+.Dream-left{
+  width: 50%;
+  float: left;
+}
+.Dream-right{
+  width: 50%;
+  float: right;
+}
+.Dream-image{
+  width: 35%;
+  padding-left: 15%;
+  height: 50%;
+  display: inline-block;
+}
+.Experience{
+  margin: 30px;
+  padding: 30px;
+  background-color: #EEFBFF;
+  border-radius: 20px;
+}
+.experience-wrapper{
+  padding-left: 10px;
+  border-left: 3px solid;
+}
+
+.experience-content{
+  padding-top: 20px;
+}
+
+.experience-content h4{
+  color: #8845f4;
+}
